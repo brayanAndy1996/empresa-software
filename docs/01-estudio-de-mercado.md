@@ -28,7 +28,7 @@ No conviene que construyas facturación electrónica desde cero al inicio. Es me
 | Freelancers | Precio bajo | Riesgo de abandono y poca formalidad |
 
 ## 4. Precios publicados (referenciales)
-Son de blogs de empresas que venden el servicio y no coinciden entre sí ([Alaz](https://alaz.pe/blog/cuanto-cuesta-software-a-medida-peru-2026), [Prodix](https://prodixperu.com/es/blog/cuanto-cuesta-software-a-medida-peru-2026)):
+Resumen de varios blogs de empresas que venden el servicio; no coinciden entre sí y no pude confirmar qué rango da cada uno. Por ejemplo: ([Alaz](https://alaz.pe/blog/cuanto-cuesta-software-a-medida-peru-2026), [Prodix](https://prodixperu.com/es/blog/cuanto-cuesta-software-a-medida-peru-2026)):
 
 - Automatizaciones o sistemas simples: S/ 8 000 a 25 000
 - Plataforma web con usuarios y reportes: S/ 15 000 a 50 000
