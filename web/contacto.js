@@ -8,6 +8,6 @@ document.getElementById('formulario').addEventListener('submit', (e) => {
     return;
   }
   const d = new FormData(e.target);
-  const texto = `Hola Orvanta, soy ${d.get('nombre')}. Rubro: ${d.get('rubro')}. Quiero mejorar: ${d.get('proceso')}`;
+  const texto = `Hola Orbyte, soy ${d.get('nombre')}. Rubro: ${d.get('rubro')}. Quiero mejorar: ${d.get('proceso')}`;
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
 });

@@ -1,7 +1,7 @@
 # Marca
 
-## Elegida: Orvanta
-![Logo](../marca/final/orvanta-logo.svg)
+## Elegida: Orbyte
+![Logo](../marca/final/orbyte-logo.svg)
 
 Eslogan: **Automatiza. Controla. Crece.** Archivos en `marca/final/`.
 
@@ -14,7 +14,7 @@ Eslogan: **Automatiza. Controla. Crece.** Archivos en `marca/final/`.
 
 Tipografía: **Manrope** (800 y 400).
 
-Pendiente: Indecopi, dominio y redes. Nombres parecidos vistos en la web: Orventa Systems y ORVENANT.
+Pendiente: Indecopi, dominio y redes. Usos del nombre vistos en la web: una firma de TI en Bélgica (Braine-l'Alleud) y Orbyte Aerospace Technologies (software de simulación). No apareció ninguno en Perú en una búsqueda rápida.
 
 ---
 

@@ -13,6 +13,6 @@ Software personalizado para negocios. No es un SaaS: cada cliente recibe un sist
 En `web/` (HTML estático). Antes de publicar, pon tu número en `web/contacto.js`.
 
 ## Siguientes pasos
-1. Verificar que Orvanta esté libre (Indecopi, dominio, redes).
+1. Verificar que Orbyte esté libre (Indecopi, dominio, redes).
 2. Publicar la web.
 3. Construir la primera demo y los primeros videos.
