@@ -10,9 +10,17 @@ Software personalizado para negocios. No es un SaaS: cada cliente recibe un sist
 | [Clientes](docs/04-conseguir-clientes.md) | Diagnóstico, mensajes, propuesta y confianza |
 
 ## Página web
-En `web/` (HTML estático). Antes de publicar, pon tu número en `web/contacto.js`.
+En `web/`: Next.js, TypeScript y Tailwind.
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+El número de WhatsApp va en `web/.env.local` (copia `web/.env.example`). Al publicar en Netlify, define `NEXT_PUBLIC_WHATSAPP` en las variables del proyecto.
 
 ## Siguientes pasos
 1. Verificar que Orbyte esté libre (Indecopi, dominio, redes).
 2. Publicar la web.
-3. Construir la primera demo y los primeros videos.
+3. Construir la primera demo (pedidos, inventario y cobranzas) y los primeros videos.
