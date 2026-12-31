@@ -1,5 +1,14 @@
 # Marca
 
+## Segunda ronda (la primera se descartó)
+![10 propuestas](../marca/ronda-2/10-propuestas.png)
+
+Forja, Cimbra, Bravik, Axentra, Hazlo, Sastre Code, Lumbre, Kyntra, Orvanta y Zentrix. Ninguno apareció como empresa de software en una búsqueda web rápida; eso no confirma que estén libres (falta Indecopi, dominio y redes). SVG en `marca/ronda-2/`.
+
+---
+
+## Primera ronda (descartada)
+
 ![Opciones](../marca/opciones-de-marca.png)
 
 | Opción | Idea | Eslogan |
