@@ -94,3 +94,5 @@ footer{padding-block:3rem}
 
 /* Tailwind pone height:auto a las imágenes; se fija el alto de los logos. */
 .barra img,footer img{height:28px;width:auto}
+/* Recorta las cifras vecinas del número animado. */
+.soles [data-slot="sliding-number-roller"]{clip-path:inset(.02em 0 .08em)}
