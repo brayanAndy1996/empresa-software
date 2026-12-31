@@ -24,40 +24,6 @@ nav a:hover{background:#F1F0EC}
 .portada{text-align:center;padding-block:3.5rem 2rem;overflow:hidden}
 .intro{color:var(--gris);font-size:1.08rem;max-width:33rem;margin:1.5rem auto}
 .acciones{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
-.escena{position:relative;margin-top:1.5rem;text-align:left}
-.pista{position:absolute;left:50%;top:0;transform-origin:top center}
-.orbita{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#D8D6CF;stroke-dasharray:3 7}
-.panel{position:absolute;z-index:20;left:50%;top:50%;translate:-50% -50%;width:320px;background:#fff;border:1px solid var(--linea);border-radius:26px;padding:1.4rem;box-shadow:0 40px 80px -35px rgba(15,23,42,.35)}
-figcaption{display:flex;justify-content:space-between;font-size:.75rem;color:var(--gris);margin-bottom:.75rem}
-.panel small{color:var(--gris);font-size:.8rem}
-.total{display:block;font:400 2.8rem/1.1 var(--titular),Georgia,serif}
-.soles{display:inline-flex;align-items:center}
-.barras{display:flex;align-items:flex-end;gap:7px;height:72px;margin:.75rem 0}
-.barras i{flex:1;background:#E7E5DF;border-radius:6px}
-.barras i:last-child{background:var(--azul)}
-.ultimo{display:flex;justify-content:space-between;border-top:1px solid var(--linea);padding-top:.6rem;font-size:.85rem}
-.ultimo b{color:var(--azul)}
-.ficha{position:absolute;left:calc(50% - 110px);top:calc(50% - 58px);width:220px;height:116px;background:#fff;border:1px solid var(--linea);border-radius:18px;padding:.85rem 1rem;box-shadow:0 22px 45px -22px rgba(15,23,42,.35);font-size:.8rem;overflow:hidden}
-.ficha>b{display:block;font-size:.85rem;margin-bottom:.45rem}
-.ficha span{color:var(--gris)}
-.ficha .soles{display:flex;color:var(--tinta);font:400 1.9rem/1 var(--titular),Georgia,serif}
-.ficha .soles span{color:inherit}
-.progreso{height:6px;background:#EEEDE8;border-radius:9px;margin:.6rem 0;overflow:hidden}
-.progreso i{display:block;height:100%;border-radius:9px}
-.fila{display:flex;justify-content:space-between;align-items:center;margin-top:1rem}
-.interruptor{display:flex;width:38px;height:22px;padding:3px;border-radius:99px;background:#D6D4CD;transition:background .3s}
-.interruptor[data-activo="true"]{background:var(--azul);justify-content:flex-end}
-.interruptor i{width:16px;height:16px;border-radius:50%;background:#fff}
-.ficha ul{list-style:none;padding:0}
-.ficha li{display:flex;align-items:center;gap:.5rem;line-height:1.45}
-.ficha li i{display:grid;place-items:center;width:13px;height:13px;border:1px solid #CFCDC6;border-radius:4px;font:800 9px var(--texto),sans-serif}
-.ficha li[data-hecho="true"]{color:var(--gris);text-decoration:line-through}
-.ficha li[data-hecho="true"] i{background:var(--azul);border-color:var(--azul);color:#fff}
-.mini{display:flex;align-items:flex-end;gap:6px;height:52px}
-.mini i{flex:1;background:#BFDBFE;border-radius:4px}
-.aviso-caja{margin-top:.75rem}
-.aviso{display:block;border:1px solid var(--linea);border-radius:10px;padding:.45rem .7rem;background:var(--papel)}
-.ficha .aviso{color:var(--tinta)}
 .notas{display:flex;justify-content:space-between;font-size:.85rem;color:var(--gris);text-align:left}
 .notas p{border-top:1px solid #CFCDC6;padding-top:.6rem}
 .notas p:last-child{text-align:right}
@@ -83,16 +49,9 @@ footer{padding-block:3rem}
   section{padding-block:4rem}
   .portada{padding-block:2rem}
   .rejilla,.pasos{grid-template-columns:1fr}
-  .escena{height:auto!important}
-  .pista{position:static;width:auto!important;height:auto!important;transform:none!important}
-  .orbita,.notas{display:none}
-  .panel{position:static;translate:none;width:100%;margin-bottom:.75rem}
-  .pista>div{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
-  .ficha{position:static;width:auto;transform:none!important;opacity:1!important;filter:none!important;padding:.75rem}
+  .notas{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Tailwind pone height:auto a las imágenes; se fija el alto de los logos. */
 .barra img,footer img{height:28px;width:auto}
-/* Recorta las cifras vecinas del número animado. */
-.soles [data-slot="sliding-number-roller"]{clip-path:inset(.02em 0 .08em)}

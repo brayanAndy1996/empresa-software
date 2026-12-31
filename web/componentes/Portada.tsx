@@ -1,4 +1,4 @@
-import { Orbita } from "@/componentes/Orbita";
+import { Orbita } from "@/componentes/orbita/Orbita";
 
 export function Portada() {
   return (
