@@ -12,7 +12,7 @@ Eslogan: **Automatiza. Controla. Crece.** Archivos en `marca/final/`.
 | Cielo | `#60A5FA` | Acento sobre fondo oscuro |
 | Papel | `#F8FAFC` | Fondo claro |
 
-Tipografía: **Manrope** (800 y 400).
+Tipografía: **Manrope** (800 y 400) en logo y texto; **Instrument Serif** en los titulares de la web.
 
 Pendiente: Indecopi, dominio y redes. Usos del nombre vistos en la web: una firma de TI en Bélgica (Braine-l'Alleud) y Orbyte Aerospace Technologies (software de simulación). No apareció ninguno en Perú en una búsqueda rápida.
 

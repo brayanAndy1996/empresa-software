@@ -10,36 +10,52 @@
 </head>
 <body>
 <header class="barra">
-  <a href="#inicio"><img src="img/logo.svg" alt="Orbyte" height="30"></a>
+  <a href="#inicio"><img src="img/logo.svg" alt="Orbyte" height="28"></a>
   <nav>
     <a href="#soluciones">Soluciones</a>
     <a href="#proceso">Cómo trabajamos</a>
     <a href="#preguntas">Preguntas</a>
-    <a class="boton" href="#contacto">Diagnóstico gratis</a>
   </nav>
+  <a class="boton" href="#contacto">Diagnóstico gratis <span aria-hidden="true">↗</span></a>
 </header>
 
 <main id="inicio">
 <section class="portada">
-  <div>
-    <p class="etiqueta">Software a medida · Perú</p>
-    <h1>Automatiza.<br>Controla.<br><span>Crece.</span></h1>
-    <p class="intro">Cuéntanos cómo trabaja tu empresa y construimos el sistema que encaja con ella. No te obligamos a adaptarte a un programa genérico.</p>
-    <p><a class="boton grande" href="#contacto">Cuéntanos tu proceso</a></p>
+  <h1>Automatiza, controla<br><em>y crece.</em></h1>
+  <p class="intro">Creamos software a la medida de tu empresa. Tú nos explicas cómo trabajas y nosotros lo ordenamos en un solo lugar.</p>
+  <p class="acciones">
+    <a class="boton" href="#contacto">Cuéntanos tu proceso <span aria-hidden="true">→</span></a>
+    <a class="boton claro" href="#proceso">Ver cómo trabajamos</a>
+  </p>
+
+  <div class="escena">
+    <svg class="orbitas" viewBox="0 0 1100 520" aria-hidden="true">
+      <ellipse cx="550" cy="265" rx="520" ry="190" transform="rotate(-7 550 265)"/>
+      <ellipse cx="550" cy="265" rx="400" ry="240" transform="rotate(12 550 265)"/>
+      <circle class="punto" cx="155" cy="145" r="7"/>
+      <circle class="punto" cx="905" cy="430" r="5"/>
+    </svg>
+
+    <figure class="panel" aria-label="Ejemplo ilustrativo de un panel de control">
+      <figcaption><span>Panel de tu negocio</span><span>Ejemplo ilustrativo</span></figcaption>
+      <small>Ventas de hoy</small>
+      <strong class="total">S/ 3 480</strong>
+      <div class="barras" aria-hidden="true"><i style="height:38%"></i><i style="height:55%"></i><i style="height:47%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:80%"></i><i style="height:100%"></i></div>
+      <ul>
+        <li><span>Pedido 1042</span><b>Entregado</b></li>
+        <li><span>Pedido 1043</span><b>En reparto</b></li>
+        <li><span>Pedido 1044</span><b>Nuevo</b></li>
+      </ul>
+    </figure>
+
+    <div class="ficha f1"><i class="verde"></i><b>Inventario</b><span>Arroz 50 kg: stock bajo</span></div>
+    <div class="ficha f2"><i class="naranja"></i><b>Cobranzas</b><span>S/ 1 215 por cobrar</span></div>
+    <div class="ficha f3"><i class="lila"></i><b>Citas</b><span>Recordatorio enviado</span></div>
+    <div class="ficha f4"><i class="azul"></i><b>Reportes</b><span>El resumen de tu día</span></div>
+
+    <p class="nota izq">Hecho según<br>tus procesos.</p>
+    <p class="nota der">Menos desorden.<br>Más control.</p>
   </div>
-  <figure class="panel" aria-label="Ejemplo ilustrativo de un panel de control">
-    <figcaption>Ejemplo ilustrativo</figcaption>
-    <div class="cifras">
-      <div><small>Ventas de hoy</small><strong>S/ 3 480</strong></div>
-      <div><small>Pedidos</small><strong>27</strong></div>
-      <div><small>Por cobrar</small><strong>S/ 1 215</strong></div>
-    </div>
-    <ul>
-      <li><span>Pedido 1042</span><b class="ok">Entregado</b></li>
-      <li><span>Pedido 1043</span><b>En reparto</b></li>
-      <li><span>Arroz 50 kg</span><b class="alerta">Stock bajo</b></li>
-    </ul>
-  </figure>
 </section>
 
 <section class="banda">
