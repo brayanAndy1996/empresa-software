@@ -4,7 +4,7 @@
 **Formatos:** grabación de pantalla de demos, texto animado, chats simulados (marcados como ejemplo), antes y después.
 
 ## Perfil
-- Nombre: `Amoldo | Software a medida Perú`
+- Nombre: `Orvanta | Software a medida Perú`
 - Bio: `Sistemas hechos para tu negocio 🇵🇪 Diagnóstico gratis 👇`
 - Contacto: enlace a WhatsApp o a la web. Las condiciones para poner enlace cambian según tipo de cuenta: revísalas en la app.
 - Si usas cuenta de empresa, usa solo música de la biblioteca comercial.
