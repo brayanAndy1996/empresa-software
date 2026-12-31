@@ -38,7 +38,7 @@ Resumen de varios blogs de empresas que venden el servicio; no coinciden entre s
 ### Propuesta de entrada (mi recomendación, no un dato de mercado)
 | Etapa | Precio | Entrega |
 |---|---|---|
-| Diagnóstico | Gratis, 45 min | Mapa del proceso y propuesta |
+| Análisis | Gratis, 45 min | Mapa del proceso y alcance inicial |
 | Primer módulo | S/ 2 500 a 6 000 | 3 a 5 semanas |
 | Módulos siguientes | Según alcance | Por etapas |
 | Soporte mensual | S/ 200 a 600 | Correcciones y respaldo |

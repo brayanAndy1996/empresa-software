@@ -5,7 +5,7 @@
 
 ## Perfil
 - Nombre: `Orbyte | Software a medida Perú`
-- Bio: `Sistemas hechos para tu negocio 🇵🇪 Diagnóstico gratis 👇`
+- Bio: `Sistemas hechos para tu negocio 🇵🇪 Análisis gratis 👇`
 - Contacto: enlace a WhatsApp o a la web. Las condiciones para poner enlace cambian según tipo de cuenta: revísalas en la app.
 - Si usas cuenta de empresa, usa solo música de la biblioteca comercial.
 
@@ -28,7 +28,7 @@ Gancho en los primeros 2 segundos, 15 a 35 segundos, texto grande y centrado, un
 |6|Confianza|SaaS o a medida: cuándo conviene cada uno|
 |7|Dolor|Lo que cuesta anotar todo dos veces (con supuestos visibles)|
 |8|Demo|Orden de taller con estado para el cliente|
-|9|Confianza|Cómo es un diagnóstico, paso a paso|
+|9|Confianza|Cómo es el análisis gratis, paso a paso|
 |10|Dolor|Tu negocio se detiene si falta una persona|
 |11|Demo|Cuentas por cobrar en una sola pantalla|
 |12|Confianza|Cuánto cuesta y por qué|
@@ -64,12 +64,12 @@ Gancho en los primeros 2 segundos, 15 a 35 segundos, texto grande y centrado, un
 - Cierre: "¿Así registras tus pedidos? Comenta SISTEMA."
 
 **Día 9**
-- "Antes de cobrarte, entendemos tu negocio" → 1. Nos cuentas tu proceso. 2. Lo dibujamos. 3. Propuesta con precio y plazo. 4. Entregas por etapas.
+- "Antes de cobrarte, entendemos tu negocio" → 1. Análisis gratis. 2. Requerimientos. 3. Mockups. 4. Contrato. 5. Desarrollo. 6. Marcha blanca.
 
 ## Rutina y métricas
 - 1 video diario; graba 7 en un solo día.
 - Responde comentarios el mismo día.
-- Mide cada semana: retención a 3 s, visto completo, guardados, comentarios, mensajes y diagnósticos agendados.
+- Mide cada semana: retención a 3 s, visto completo, guardados, comentarios, mensajes y análisis agendados.
 - Cada 2 semanas repite lo que trajo mensajes y elimina lo que no.
 
 No compres seguidores, no inventes testimonios ni presentes una demo como si fuera un cliente. TikTok gratis puede tardar meses en traer clientes: combínalo con contacto directo.

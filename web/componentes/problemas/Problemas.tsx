@@ -1,8 +1,7 @@
 "use client";
 
-import { motion, useInView, useReducedMotion } from "motion/react";
-import { useRef, useState } from "react";
-import { usePaso } from "../usePaso";
+import { motion } from "motion/react";
+import { useTarjetaViva } from "../useTarjetaViva";
 import { Caja, Cuaderno, Estante, Mensajes, type Dibujo } from "./dibujos";
 import "./problemas.css";
 
@@ -14,29 +13,12 @@ const PROBLEMAS: { titulo: string; texto: string; Dibujo: Dibujo; ritmo: number 
 ];
 
 function Tarjeta({ titulo, texto, Dibujo, ritmo }: (typeof PROBLEMAS)[number]) {
-  const ref = useRef<HTMLElement>(null);
-  const visible = useInView(ref, { amount: 0.3 });
-  // En pantallas táctiles no hay mouse: se resalta la tarjeta que está al centro.
-  const alCentro = useInView(ref, { margin: "-45% 0px -45% 0px" });
-  const [encima, setEncima] = useState(false);
-  const sinMovimiento = useReducedMotion();
-  const paso = usePaso(visible && !sinMovimiento, encima ? ritmo * 0.6 : ritmo);
-  const tactil = typeof window !== "undefined" && window.matchMedia("(hover: none)").matches;
-  const activa = encima || (tactil && alCentro);
+  const { paso, props } = useTarjetaViva(ritmo, 3);
 
   return (
-    <motion.article
-      ref={ref}
-      className="problema"
-      data-activa={activa}
-      onHoverStart={() => setEncima(true)}
-      onHoverEnd={() => setEncima(false)}
-      animate={{ y: activa && !sinMovimiento ? -16 : 0 }}
-      transition={{ type: "spring", stiffness: 300, damping: 22 }}
-    >
+    <motion.article className="problema" {...props}>
       <div className="lienzo" aria-hidden="true">
-        {/* Sin movimiento, se muestra un momento fijo que explica el problema. */}
-        <Dibujo paso={sinMovimiento ? 3 : paso} />
+        <Dibujo paso={paso} />
       </div>
       <h3>{titulo}</h3>
       <p>{texto}</p>

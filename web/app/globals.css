@@ -31,10 +31,7 @@ nav a:hover{background:#F1F0EC}
 .rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
 article{border:1px solid var(--linea);border-radius:22px;padding:1.5rem;background:var(--papel)}
 #soluciones article{background:#fff}
-.oscura,footer{background:var(--tinta);color:#fff}
-.pasos{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;counter-reset:p}
-.pasos li{counter-increment:p;border-top:2px solid var(--cielo);padding-top:1rem}
-.pasos li::before{content:counter(p);display:block;font-family:var(--titular),Georgia,serif;font-size:3rem;color:var(--cielo)}
+footer{background:var(--tinta);color:#fff}
 details{border-bottom:1px solid var(--linea);padding:1rem 0;max-width:46rem}
 summary{font-weight:800;cursor:pointer}
 details p{margin-top:.6rem}
@@ -45,10 +42,10 @@ input:focus,textarea:focus{outline:2px solid var(--azul);border-color:transparen
 form .boton{justify-self:start;margin-top:0}
 footer{padding-block:3rem}
 @media (max-width:820px){
+  .rejilla{grid-template-columns:1fr}
   nav{display:none}
   section{padding-block:4rem}
   .portada{padding-block:2rem}
-  .rejilla,.pasos{grid-template-columns:1fr}
   .notas{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

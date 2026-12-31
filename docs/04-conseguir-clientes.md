@@ -9,7 +9,15 @@
 ## Mensaje inicial
 > Hola, [nombre]. Hago sistemas a medida para negocios como [rubro]. Estoy conversando con dueños para entender qué les quita más tiempo. ¿Me regalas 20 minutos esta semana? Sin compromiso.
 
-## Diagnóstico
+## Cómo trabajamos
+1. **Análisis gratis.**
+2. **Requerimientos** funcionales y no funcionales, con historias de usuario.
+3. **Mockups interactivos:** UI/UX de los requerimientos y estilo.
+4. **Contrato:** precio, tiempos y términos.
+5. **Desarrollo.**
+6. **Marcha blanca** en producción; termina cuando el cliente aprueba.
+
+## Preguntas del análisis
 1. ¿Qué vendes y cuántas personas trabajan?
 2. Cuéntame un pedido desde que llega hasta que se cobra.
 3. ¿Dónde se anota cada cosa?
@@ -25,7 +33,7 @@ Problema, alcance (qué incluye y **qué no**), etapas y fechas, precio y pagos,
 ## Cómo generar confianza sin portafolio
 - 3 demos funcionando con negocios ficticios.
 - Precios y proceso explicados con claridad.
-- Primer módulo pequeño: el cliente arriesga poco.
+- Mockups antes del contrato: el cliente ve lo que recibirá.
 - Avances visibles cada semana.
 
 ## ⚠️ Tu empleo actual

@@ -22,7 +22,7 @@ const titular = localFont({
 export const metadata: Metadata = {
   title: "Orbyte | Software a medida para tu negocio en Perú",
   description:
-    "Construimos sistemas a la medida de los procesos de tu empresa. Automatiza, controla y crece. Diagnóstico gratis.",
+    "Construimos sistemas a la medida de los procesos de tu empresa. Automatiza, controla y crece. Análisis gratis.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

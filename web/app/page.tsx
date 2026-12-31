@@ -4,7 +4,7 @@ import { Pie } from "@/componentes/Pie";
 import { Portada } from "@/componentes/Portada";
 import { Preguntas } from "@/componentes/Preguntas";
 import { Problemas } from "@/componentes/problemas/Problemas";
-import { Proceso } from "@/componentes/Proceso";
+import { Proceso } from "@/componentes/proceso/Proceso";
 import { Soluciones } from "@/componentes/Soluciones";
 
 export default function Inicio() {

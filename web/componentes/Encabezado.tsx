@@ -8,7 +8,7 @@ export function Encabezado() {
           <a href="#proceso">Cómo trabajamos</a>
           <a href="#preguntas">Preguntas</a>
         </nav>
-        <a className="boton" href="#contacto">Diagnóstico gratis <span aria-hidden="true">↗</span></a>
+        <a className="boton" href="#contacto">Análisis gratis <span aria-hidden="true">↗</span></a>
       </header>
     </>
   );
