@@ -3,7 +3,7 @@ import { Encabezado } from "@/componentes/Encabezado";
 import { Pie } from "@/componentes/Pie";
 import { Portada } from "@/componentes/Portada";
 import { Preguntas } from "@/componentes/Preguntas";
-import { Problemas } from "@/componentes/Problemas";
+import { Problemas } from "@/componentes/problemas/Problemas";
 import { Proceso } from "@/componentes/Proceso";
 import { Soluciones } from "@/componentes/Soluciones";
 

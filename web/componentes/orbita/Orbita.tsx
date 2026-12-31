@@ -2,6 +2,7 @@
 
 import { motion, useAnimationFrame, useInView, useMotionValue, useReducedMotion, useTransform, type MotionValue } from "motion/react";
 import { useEffect, useRef, useState } from "react";
+import { usePaso } from "../usePaso";
 import { PanelVentas } from "./PanelVentas";
 import { crearTarjetas, type DatosTarjeta } from "./tarjetas";
 import "./orbita.css";
@@ -36,17 +37,6 @@ function Tarjeta({ indice, total, giro, datos }: { indice: number; total: number
       {datos.cuerpo}
     </motion.div>
   );
-}
-
-/** Cambia de paso cada cierto tiempo para que las tarjetas se vean en uso. */
-function usePaso(activo: boolean) {
-  const [paso, setPaso] = useState(0);
-  useEffect(() => {
-    if (!activo) return;
-    const id = setInterval(() => setPaso((p) => p + 1), 2200);
-    return () => clearInterval(id);
-  }, [activo]);
-  return paso;
 }
 
 export function Orbita() {
